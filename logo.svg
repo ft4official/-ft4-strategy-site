@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f3dda9"/><stop offset="1" stop-color="#b58b42"/></linearGradient></defs>
+<rect x="3" y="3" width="114" height="114" rx="22" fill="#0c1016" stroke="#6f5a35" stroke-width="2"/>
+<path d="M20 83 L42 61 L55 72 L86 35" fill="none" stroke="url(#g)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M70 35 H86 V51" fill="none" stroke="url(#g)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M24 92 H96" stroke="#4a515b" stroke-width="2"/>
+<text x="60" y="108" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="2" text-anchor="middle" fill="#e8d5a2">FT4</text>
+</svg>
