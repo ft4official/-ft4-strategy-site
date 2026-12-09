@@ -1,22 +1,30 @@
-# FT4 Strategy — two-option landing page
+# FT4 Strategy — premium white-theme website version
 
-This page opens with only two choices:
-1. **Join Telegram** → `https://t.me/Ft4officialfx`
-2. **FT4 Strategy** → opens `basic-ft4.pdf`
+This is a lightweight, responsive static website. It uses plain HTML, CSS and JavaScript, so no paid framework, database or build step is required.
 
-## Important: add the PDF
-The website package does not contain your actual basic strategy PDF yet.
-- Put your PDF in the same folder as `index.html` and `logo.svg`.
-- Name it exactly `basic-ft4.pdf`.
-- If you upload the files to GitHub Pages, upload the PDF to the same repository root as well.
-- If the PDF is hosted elsewhere, change the second card's `href="basic-ft4.pdf"` in `index.html` to the full PDF URL.
+## Files
+- `index.html` — homepage, strategy overview, framework, Telegram CTA, FAQ and risk disclosure.
+- `logo.svg` — original FT4 monogram logo used for the header and browser tab.
 
 ## Preview locally
-Extract the ZIP and open `index.html` in a browser. Telegram will open the provided channel. The PDF button works after you add `basic-ft4.pdf`.
+1. Extract the ZIP.
+2. Open `index.html` in Chrome, Edge or Firefox.
 
-## Free hosting with GitHub Pages
-1. Sign in at https://github.com/ and create a public repository named `ft4-strategy-site`.
-2. Upload `index.html`, `logo.svg`, and `basic-ft4.pdf` to the repository root.
-3. Go to **Settings → Pages**.
-4. Select **Deploy from a branch**, choose `main` and `/(root)`, then Save.
-5. Use the published URL shown in Settings → Pages.
+## Free deployment option: GitHub Pages
+1. Create/sign in to a GitHub account.
+2. Create a new **public** repository, e.g. `ft4-strategy-site`.
+3. Upload `index.html` and `logo.svg` to the repository root.
+4. Open repository **Settings → Pages**.
+5. Under Build and deployment, choose **Deploy from a branch**, select `main` and `/ (root)`, then Save.
+6. Wait for the published URL shown in the Pages section. It will normally look like `https://YOUR-USERNAME.github.io/ft4-strategy-site/`.
+
+Alternative: use Vercel or Netlify static hosting by importing the GitHub repository. Free-plan availability and limits can change; check the provider's current terms.
+
+## Before launch
+- Verify the Telegram invite is correct and the group/channel is ready for public visitors.
+- Replace or expand educational copy to match your actual FT4 rules; don't imply that this illustrative chart is a live signal.
+- Add a privacy policy if analytics, forms, cookies or data collection are added.
+- Clearly disclose any broker/IB relationship and any financial incentive.
+- Add jurisdiction-appropriate legal wording before promoting trading services globally.
+- No performance, accuracy or win-rate claims are included because none have been verified here.
+- A custom domain usually costs money; use the free hosting subdomain initially.
