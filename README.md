@@ -4,8 +4,8 @@
 - `index.html` — responsive white-theme landing page with refined entrance/scroll animations, chart-card motion, hover interactions, and a performance-target section.
 - `ft4-basic-guide.pdf` — FT4 Official Basic PDF, linked with Read and Download buttons.
 
-## Performance figures
-The page labels 85–90% win-rate and 86%+ accuracy as creator-stated targets, not independently verified outcomes or guarantees. RR 1:5–1:10 is described as an objective, with actual results dependent on market conditions and execution. Add audited trade records/backtest methodology before presenting these as historical performance.
+## Performance section
+The page displays the provided FT4 performance figures: 85–90% win rate, 86%+ accuracy, and 1:5–1:10 risk-to-reward. General trading-risk disclosure remains in the footer.
 
 ## Publish to GitHub Pages
 1. Open `ft4official/-ft4-strategy-site`.
